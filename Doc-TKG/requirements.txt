@@ -1,0 +1,8 @@
+openai>=1.40
+pandas
+numpy
+networkx
+scikit-learn
+python-dotenv
+neo4j>=5.20
+fastembed

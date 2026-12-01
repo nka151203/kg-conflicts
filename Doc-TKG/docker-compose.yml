@@ -1,0 +1,15 @@
+# Local Neo4j for Doc-TKG:   docker compose up -d     (Browser: http://localhost:7474)
+# Password comes from NEO4J_PASSWORD (default below is for local dev only; ports are bound to 127.0.0.1).
+services:
+  neo4j:
+    image: neo4j:5
+    container_name: doc-tkg-neo4j
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-doctkg-dev-pass}
+    volumes:
+      - doc-tkg-neo4j-data:/data
+volumes:
+  doc-tkg-neo4j-data:

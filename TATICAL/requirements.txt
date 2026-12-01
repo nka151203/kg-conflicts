@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+sklearn
+argparse
+
+torch
+transformers
+datasets
+bitsandbytes

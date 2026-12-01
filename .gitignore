@@ -1,2 +1,6 @@
 .env
 .claude/
+results/
+__pycache__/
+.venv/
+!Doc-TKG/results/.gitkeep

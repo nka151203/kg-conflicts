@@ -16,8 +16,6 @@ env/
 
 # Pipeline outputs
 results/
-*.csv
-!wiki_pipeline/prompts/taxonomy/*.csv
 
 # OS / editor
 .DS_Store
